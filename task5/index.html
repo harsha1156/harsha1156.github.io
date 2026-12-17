@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of P. Harsha, a computer science engineering student learning full-stack web development.">
+  <title>P. Harsha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">Harsha<span>.</span></a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-btn" class="theme-btn" type="button" aria-label="Switch between light and dark theme">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>P. Harsha</h1>
+        <p class="tagline">Computer science engineering student learning to build full-stack web applications.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="https://github.com/harsha1156" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <h2>About Me</h2>
+        <p>I am a computer science engineering student who enjoys turning ideas into working software. I work with Java and C++ for object-oriented programming, implement algorithms in C, and build web applications with React and Spring Boot.</p>
+        <p>This site was built during my Web Development Internship and is hosted for free on GitHub Pages.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>Java</li><li>C</li><li>C++</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+          <li>React JS</li><li>Spring Boot</li><li>Node.js and Express</li><li>Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Solar Panel Management System</h3>
+            <p>A dashboard built with React JS and a Spring Boot backend, with JWT authentication.</p>
+            <p class="tags">React JS · Spring Boot · JWT</p>
+          </article>
+          <article class="card">
+            <h3>Digital Payments Backend</h3>
+            <p>A Spring Boot backend for a digital payments app, using the JDBC DAO architecture.</p>
+            <p class="tags">Spring Boot · JDBC · DAO</p>
+          </article>
+          <article class="card">
+            <h3>Algorithms in C</h3>
+            <p>Implementations of searching, sorting, divide and conquer, greedy and graph algorithms.</p>
+            <p class="tags">C · Algorithms</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="internship">
+      <div class="container">
+        <h2>Internship Tasks</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Task 1: Landing Page</h3>
+            <p>A responsive landing page using HTML, CSS, Flexbox and Grid.</p>
+          </article>
+          <article class="card">
+            <h3>Task 2: To-Do List</h3>
+            <p>A vanilla JavaScript app to add, complete and delete tasks.</p>
+            <a href="https://github.com/harsha1156/task-2-to-do-list" target="_blank" rel="noopener">View repository</a>
+          </article>
+          <article class="card">
+            <h3>Task 3: Books REST API</h3>
+            <p>A Node.js and Express API with GET, POST, PUT and DELETE endpoints.</p>
+            <a href="https://github.com/harsha1156/task-3-books-api" target="_blank" rel="noopener">View repository</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-wrapper">
+      <p>&copy; <span id="year">2026</span> P. Harsha. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="https://github.com/harsha1156" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
